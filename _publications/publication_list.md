@@ -656,24 +656,7 @@ Huy T. Nguyen, Huy G. Tran, Trung Hieu Vu, Hoa T. Nguyen, <strong>N. T. Nguyen</
 </div>
 </li>
 
-<!-- ======================== SUBMISSION 13 ======================== -->
-<li data-topics="isac ml mimo" data-year="2026">
-<div class="pub-main">
-<strong>N. T. Nguyen</strong>, P. N. Tran, M. Ma, H. T. Nguyen, A. Alkhateeb, and M. Juntti,  
-<span class="pub-title">"<a href="https://arxiv.org/pdf/2610.12507" target="_blank">Energy-Efficient Spiking Neural Networks for Sensing-Aided Beam Prediction</a>,"</span> <span><em>International Conference on Computing and Communication Technologies (RIVF)</em></span>, 2026. (<strong>submitted</strong>)
-</div>
-<div class="pub-actions">
 
-<details style="display:block; margin-top:6px;"><summary style="display:flex; justify-content:flex-start; align-items:center; list-style:none; cursor:pointer; padding:0;"><span style="display:inline-block; padding:4px 8px; min-width:auto; text-align:center; background:#E6FFFA; border:1px solid #14B8A6; border-radius:4px; color:#0F766E; font-weight:600; font-size:12px; line-height:1.2;">BibTeX</span></summary><div style="position:relative; margin-top:8px; background:#ffeef5; border:1px solid #f6c5db; border-radius:8px; padding:10px; text-align:left;"><pre style="margin:0; overflow:auto; font-size:12px; line-height:1.25;"><code id="bib-4">@inproceedings{nguyen2026energyefficient,
-  title={Energy-Efficient Spiking Neural Networks for Sensing-Aided Beam Prediction},
-  author={N. T. Nguyen and P. N. Tran and M. Ma and H. T. Nguyen and A. Alkhateeb and M. Juntti},
-  booktitle={International Conference on Computing and Communication Technologies (RIVF)},
-  year={2026},
-  note={submitted}
-}</code></pre><button style="position:absolute; top:6px; right:6px; border:1px solid #94A3B8; background:#F1F5F9; border-radius:8px; padding:2px 8px; font-size:12px; cursor:pointer;" onclick="copyBib('bib-4', this); return false;">Copy</button></div></details>
-<a class="pub-view-btn" href="https://arxiv.org/pdf/2610.12507" target="_blank">View</a>
-</div>
-</li>
 
 <!-- ======================== SUBMISSION 13 ======================== -->
 <li data-topics="ml mimo" data-year="2026">
@@ -697,7 +680,7 @@ Huy T. Nguyen, Huy G. Tran, Trung Hieu Vu, Hoa T. Nguyen, <strong>N. T. Nguyen</
 <li data-topics="mimo" data-year="2026">
 <div class="pub-main">
 L. Ribeiro, E. M. Taghavi, R. S. Bhagavathula, <strong>N. T. Nguyen</strong>, D. Kumar, M. Tayyab, M. Jada, D. Laselva, and M. Juntti,  
-<span class="pub-title">"Energy‑Efficient 6G Radio Networks: An Industry Review of Transmit Antenna and Power Adaptations,"</span> <span><em>IEEE Wireless Communications</em></span>, 2026. (<strong>submitted</strong>)
+<span class="pub-title">"Energy‑Efficient 6G Radio Networks: An Industry Review of Transmit Antenna and Power Adaptations,"</span> <span><em>IEEE Wireless Communications</em></span>, 2026. (<strong>major revision</strong>)
 </div>
 <div class="pub-actions">
 
@@ -706,7 +689,7 @@ L. Ribeiro, E. M. Taghavi, R. S. Bhagavathula, <strong>N. T. Nguyen</strong>, D.
   author={L. Ribeiro and E. M. Taghavi and R. S. Bhagavathula and N. T. Nguyen and D. Kumar and M. Tayyab and M. Jada and D. Laselva and M. Juntti},
   journal={IEEE Wireless Commun. Mag.},
   year={2026},
-  note={submitted}
+  note={major revision}
 }</code></pre><button style="position:absolute; top:6px; right:6px; border:1px solid #94A3B8; background:#F1F5F9; border-radius:8px; padding:2px 8px; font-size:12px; cursor:pointer;" onclick="copyBib('bib-6', this); return false;">Copy</button></div></details>
 </div>
 </li>
@@ -896,23 +879,7 @@ T. Fang, <strong>N. T. Nguyen</strong>, and M. Juntti,
 </li>
 
 
-<!-- ======================== SUBMISSION 13 ======================== -->
-<li data-topics="isac ris mimo" data-year="2026">
-<div class="pub-main">
-S. Uniyal, T. Fang, M. D. Renzo, M. Juntti, and <strong>N. T. Nguyen</strong>,  
-"<a href="https://arxiv.org/pdf/2608.02169" target="_blank">Performance Analysis and Joint Beamforming for Hybrid RIS-Aided Massive MIMO ISAC</a>," <span><em>IEEE Transactions on Wireless Communications</em></span>, 2026. (<strong>minor revision</strong>)
-</div>
-<div class="pub-actions">
-<details style="display:block; margin-top:6px;"><summary style="display:flex; justify-content:flex-start; align-items:center; list-style:none; cursor:pointer; padding:0;"><span style="display:inline-block; padding:4px 8px; min-width:auto; text-align:center; background:#E6FFFA; border:1px solid #14B8A6; border-radius:4px; color:#0F766E; font-weight:600; font-size:12px; line-height:1.2;">BibTeX</span></summary><div style="position:relative; margin-top:8px; background:#ffeef5; border:1px solid #f6c5db; border-radius:8px; padding:10px; text-align:left;"><pre style="margin:0; overflow:auto; font-size:12px; line-height:1.25;"><code id="bib-17">@article{uniyal2026performance,
-  title={Performance Analysis and Joint Beamforming for Hybrid {RIS}-Aided Massive {MIMO} {ISAC}},
-  author={S. Uniyal and T. Fang and M. D. Renzo and M. Juntti and N. T. Nguyen},
-  journal={IEEE Trans. Wireless Commun.},
-  year={2026},
-  note={minor revision}
-}</code></pre><button style="position:absolute; top:6px; right:6px; border:1px solid #94A3B8; background:#F1F5F9; border-radius:8px; padding:2px 8px; font-size:12px; cursor:pointer;" onclick="copyBib('bib-17', this); return false;">Copy</button></div></details>
-<a class="pub-view-btn" href="https://arxiv.org/pdf/2608.02169" target="_blank">View</a>
-</div>
-</li>
+
 
 
 
@@ -924,6 +891,24 @@ S. Uniyal, T. Fang, M. D. Renzo, M. Juntti, and <strong>N. T. Nguyen</strong>,
 <h2 class="pub-section-title">Journal Publications</h2>
 
 <ol class="pub-justify">
+
+<!-- ======================== SUBMISSION 13 ======================== -->
+<li data-topics="isac ris mimo" data-year="2026">
+<div class="pub-main">
+S. Uniyal, T. Fang, M. D. Renzo, M. Juntti, and <strong>N. T. Nguyen</strong>,  
+"<a href="https://arxiv.org/pdf/2608.02169" target="_blank">Performance Analysis and Joint Beamforming for Hybrid RIS-Aided Massive MIMO ISAC</a>," <span><em>IEEE Transactions on Wireless Communications</em></span>, 2026. (<strong>accepted</strong>)
+</div>
+<div class="pub-actions">
+<details style="display:block; margin-top:6px;"><summary style="display:flex; justify-content:flex-start; align-items:center; list-style:none; cursor:pointer; padding:0;"><span style="display:inline-block; padding:4px 8px; min-width:auto; text-align:center; background:#E6FFFA; border:1px solid #14B8A6; border-radius:4px; color:#0F766E; font-weight:600; font-size:12px; line-height:1.2;">BibTeX</span></summary><div style="position:relative; margin-top:8px; background:#ffeef5; border:1px solid #f6c5db; border-radius:8px; padding:10px; text-align:left;"><pre style="margin:0; overflow:auto; font-size:12px; line-height:1.25;"><code id="bib-17">@article{uniyal2026performance,
+  title={Performance Analysis and Joint Beamforming for Hybrid {RIS}-Aided Massive {MIMO} {ISAC}},
+  author={S. Uniyal and T. Fang and M. D. Renzo and M. Juntti and N. T. Nguyen},
+  journal={IEEE Trans. Wireless Commun.},
+  year={2026},
+  note={accepted}
+}</code></pre><button style="position:absolute; top:6px; right:6px; border:1px solid #94A3B8; background:#F1F5F9; border-radius:8px; padding:2px 8px; font-size:12px; cursor:pointer;" onclick="copyBib('bib-17', this); return false;">Copy</button></div></details>
+<a class="pub-view-btn" href="https://arxiv.org/pdf/2608.02169" target="_blank">View</a>
+</div>
+</li>
 
 <!-- ======================== SUBMISSION 2 ======================== -->
 <li data-topics="isac mimo" data-year="2026">
@@ -1887,6 +1872,25 @@ G. M. Gadiel, <strong>N. T. Nguyen</strong>, and K. Lee,
 
 
 <ol class="pub-justify">
+
+<!-- ======================== SUBMISSION 13 ======================== -->
+<li data-topics="isac ml mimo" data-year="2026">
+<div class="pub-main">
+<strong>N. T. Nguyen</strong>, P. N. Tran, M. Ma, H. T. Nguyen, A. Alkhateeb, and M. Juntti,  
+<span class="pub-title">"<a href="https://arxiv.org/pdf/2610.12507" target="_blank">Energy-Efficient Spiking Neural Networks for Sensing-Aided Beam Prediction</a>,"</span> <span><em>International Conference on Computing and Communication Technologies (RIVF)</em></span>, 2026.
+</div>
+<div class="pub-actions">
+
+<details style="display:block; margin-top:6px;"><summary style="display:flex; justify-content:flex-start; align-items:center; list-style:none; cursor:pointer; padding:0;"><span style="display:inline-block; padding:4px 8px; min-width:auto; text-align:center; background:#E6FFFA; border:1px solid #14B8A6; border-radius:4px; color:#0F766E; font-weight:600; font-size:12px; line-height:1.2;">BibTeX</span></summary><div style="position:relative; margin-top:8px; background:#ffeef5; border:1px solid #f6c5db; border-radius:8px; padding:10px; text-align:left;"><pre style="margin:0; overflow:auto; font-size:12px; line-height:1.25;"><code id="bib-4">@inproceedings{nguyen2026energyefficient,
+  title={Energy-Efficient Spiking Neural Networks for Sensing-Aided Beam Prediction},
+  author={N. T. Nguyen and P. N. Tran and M. Ma and H. T. Nguyen and A. Alkhateeb and M. Juntti},
+  booktitle={International Conference on Computing and Communication Technologies (RIVF)},
+  year={2026},
+  note={accepted}
+}</code></pre><button style="position:absolute; top:6px; right:6px; border:1px solid #94A3B8; background:#F1F5F9; border-radius:8px; padding:2px 8px; font-size:12px; cursor:pointer;" onclick="copyBib('bib-4', this); return false;">Copy</button></div></details>
+<a class="pub-view-btn" href="https://arxiv.org/pdf/2610.12507" target="_blank">View</a>
+</div>
+</li>
 
 <!-- ======================== SUBMISSION 13 ======================== -->
 <li data-topics="isac" data-year="2026">
