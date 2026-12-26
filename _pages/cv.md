@@ -30,6 +30,7 @@ redirect_from:
 <div class="site-card cv-card">
 <div class="cv-title">Research funding and grants</div>
 <div class="cv-sub">Individual fellowships and funding</div>
+<div class="cv-row"><div class="cv-date">2026</div><div class="cv-body"><strong>Jane and Aatos Erkko Foundation</strong>, LIGHT-Net: energy-efficient and privacy-aware sensing and communications for 6G. &euro;1,265,000, PI</div></div>
 <div class="cv-row"><div class="cv-date">2026</div><div class="cv-body"><strong>Business Finland &ndash; Nokia</strong>, Radio Energy Saving in 6G (REINs-6G 2026). &euro;110,000, Co-PI</div></div>
 <div class="cv-row"><div class="cv-date">2025 &ndash; 2029</div><div class="cv-body"><strong>RCF Academy</strong>, Sustainable 6G Radio Access Networks (S6GRAN). &euro;266,564, Co-PI</div></div>
 <div class="cv-row"><div class="cv-date">2025</div><div class="cv-body"><strong>Business Finland &ndash; Nokia</strong>, Radio Adaptations for Network Energy Saving in 6G (6G RNES 2025). &euro;170,000, Co-PI</div></div>
@@ -39,6 +40,7 @@ redirect_from:
 <div class="cv-row"><div class="cv-date">2022 &ndash; 2023</div><div class="cv-body"><strong>Nokia Foundation Jorma Ollila Grant</strong>, DECENT: Deep Unfolding for Energy-Efficient Transceiver Designs in 6G THz Systems. &euro;12,000, PI</div></div>
 <div class="cv-row"><div class="cv-date">2013 &ndash; 2014</div><div class="cv-body"><strong>Samsung Talent Grant</strong>: one-year financial assistance, internship and an engineering position at Samsung Vietnam Mobile R&amp;D Center</div></div>
 <div class="cv-sub">International collaborative funding</div>
+<div class="cv-row"><div class="cv-date">2026</div><div class="cv-body"><strong>Australian Research Council (Discovery Projects)</strong>, Machine Learning Assisted Nonlinearity Mitigation for 6G Wireless Systems, with the University of Technology Sydney. AUD 814,327, Co-I</div></div>
 <div class="cv-row"><div class="cv-date">2026 &ndash; 2028</div><div class="cv-body"><strong>Vietnam&rsquo;s NAFOSTED</strong>, Toward Sustainable ISAC: Optimizing Energy Efficiency through Integration of Advanced Systems and Smart Resource Allocation. &euro;35,000</div></div>
 </div>
 

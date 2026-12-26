@@ -8,6 +8,50 @@ title: "Projects"
 <details class="site-card project-card" markdown="1">
 <summary markdown="1">
   <div class="site-card-head">
+    <span class="site-icon-chip"><span class="ico">💡</span></span>
+    <h3>LIGHT-Net — Energy-Efficient and Privacy-Aware Sensing and Communications for 6G</h3>
+  </div>
+  <div class="site-tag-row">
+    <span class="site-tag">PI</span>
+    <span class="site-tag">Jane and Aatos Erkko Foundation</span>
+  </div>
+</summary>
+<div class="project-body" markdown="1">
+  <div class="site-meta-label">Overview</div>
+  <p>LIGHT-Net develops energy-efficient and privacy-aware sensing and communications for future 6G networks. The project received &euro;1.265 million from the Jane and Aatos Erkko Foundation, the largest grant in its funding round.</p>
+  <div class="site-meta-label">Team and collaborators</div>
+  <ul>
+    <li>Co-PIs at the Centre for Wireless Communications, University of Oulu: Tung Phan, Ping Jack Soh and Markku Juntti</li>
+    <li>Collaborators: Prof. Ahmed Alkhateeb (Arizona State University) and Prof. Michael Dickey (North Carolina State University)</li>
+  </ul>
+</div>
+</details>
+
+<details class="site-card project-card" markdown="1">
+<summary markdown="1">
+  <div class="site-card-head">
+    <span class="site-icon-chip"><span class="ico">🧠</span></span>
+    <h3>Machine Learning Assisted Nonlinearity Mitigation for 6G Wireless Systems</h3>
+  </div>
+  <div class="site-tag-row">
+    <span class="site-tag">Co-I</span>
+    <span class="site-tag">Australian Research Council</span>
+  </div>
+</summary>
+<div class="project-body" markdown="1">
+  <div class="site-meta-label">Overview</div>
+  <p>Discovery Projects grant of AUD 814,327 from the Australian Research Council, led by the University of Technology Sydney (UTS). The project brings together machine learning, signal processing and wireless communications to mitigate nonlinearities in next-generation wireless systems.</p>
+  <div class="site-meta-label">Team</div>
+  <ul>
+    <li>Led by Prof. Xiaojing Huang (University of Technology Sydney)</li>
+    <li>Investigators from the University of Technology Sydney and the University of Oulu</li>
+  </ul>
+</div>
+</details>
+
+<details class="site-card project-card" markdown="1">
+<summary markdown="1">
+  <div class="site-card-head">
     <span class="site-icon-chip"><span class="ico">🌱</span></span>
     <h3>S6GRAN — Sustainable 6G Radio Access Networks</h3>
   </div>
