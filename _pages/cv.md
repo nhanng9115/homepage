@@ -96,6 +96,7 @@ redirect_from:
 
 <div class="site-card cv-card">
 <div class="cv-title">Academic service</div>
+<div class="cv-row"><div class="cv-date">2026 &ndash; present</div><div class="cv-body"><strong class="hl">Associate Editor</strong>, IEEE Transactions on Aerospace and Electronic Systems (ISAC technical area)</div></div>
 <div class="cv-row"><div class="cv-date">2026 &ndash; present</div><div class="cv-body"><strong class="hl">Editor</strong>, IEEE Transactions on Communications</div></div>
 <div class="cv-row"><div class="cv-date">2024 &ndash; present</div><div class="cv-body"><strong class="hl">Editor</strong>, IEEE Communications Letters</div></div>
 <div class="cv-row"><div class="cv-date">2026</div><div class="cv-body"><strong class="hl">Guest Editor</strong>, IEEE Communications Standards Magazine special issue &ldquo;Standardizing the AI-Native 6G Air Interface: Protocols, Coordination, and Integration&rdquo;</div></div>

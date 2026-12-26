@@ -33,7 +33,7 @@ I have also been a Visiting Scholar at North Carolina State University, USA (201
 
 **Research interests:** signal processing and optimization; deep unfolding / machine learning for massive MIMO; mmWave/THz communications; ISAC/JCAS; multimodal-sensing-assisted communications.
 
-**Professional service:** <strong style="color:var(--site-warm);">Editor of IEEE Transactions on Communications</strong> (since 2026); <strong style="color:var(--site-warm);">Editor of IEEE Communications Letters</strong> (since 2024).
+**Professional service:** <strong style="color:var(--site-warm);">Associate Editor of IEEE Transactions on Aerospace and Electronic Systems</strong> (ISAC area, since 2026); <strong style="color:var(--site-warm);">Editor of IEEE Transactions on Communications</strong> (since 2026); <strong style="color:var(--site-warm);">Editor of IEEE Communications Letters</strong> (since 2024).
 
 **Selected honors:** <strong style="color:var(--site-warm);">4 Best Paper Awards</strong> (ISAP 2025, IEEE SPAWC 2024, IEEE SSP 2023, ATC 2021). <strong style="color:var(--site-warm);">Academy of Finland Fellowship</strong> (2023). Exemplary Reviewer of IEEE TCOM (2023). Nokia Foundation Award – Jorma Ollila Grant (2022). <strong style="color:var(--site-warm);">Best Master and Doctoral Dissertation Awards</strong>, SeoulTech, 2020. Samsung Talent Scholarship, Samsung Vietnam R&D Center, 2014.
 </div>
@@ -103,18 +103,19 @@ K.-H. Ngo, <strong>N. T. Nguyen</strong>, T. Q. Dinh, T.-M. Hoang, and M. Juntti
 <div class="site-section-title">Recent news</div>
 
 <ul class="site-timeline">
+  <li><span class="site-date">Dec 2026:</span> I am honored to have been appointed as an <strong class="hl">Associate Editor of the IEEE Transactions on Aerospace and Electronic Systems (TAES)</strong> in the ISAC technical area.</li>
   <li><span class="site-date">Oct 13, 2026:</span> I am honored to have been appointed as an <strong class="hl">Editor of the IEEE Transactions on Communications</strong>.</li>
   <li><span class="site-date">Oct 7, 2026:</span> I am happy to share that <span class="hl">five of our papers</span> have been accepted to the <strong>IEEE Integrated Sensing and Communication Conference (ISAC) 2026</strong>! Congratulations to all co-authors.</li>
   <li><span class="site-date">July 31, 2026:</span> Phuong’s papers accepted to <strong>IEEE GLOBECOM 2026</strong>.</li>
   <li><span class="site-date">June 16, 2026:</span> I am happy to share that four of our papers have been accepted to IEEE SPAWC 2026!</li>
   <li><span class="site-date">May 05, 2026:</span> Tianyu's first journal paper (during PhD) has been accepted for publication in IEEE TSP. Congratulations!</li>
   <li><span class="site-date">Jan 20, 2026:</span> I am happy to share that <span class="hl">six of our papers</span> have been accepted to IEEE ICASSP and IEEE ICC 2026! Congratulations and thanks for the amazing collaborations and excited to present our work at the events!</li>
-  <li><span class="site-date">Dec 12, 2025:</span> Our paper “Joint Communications and Sensing Hybrid Beamforming Design via Deep Unfolding” is listed among the <span class="hl">25 most downloaded papers</span> in <em>IEEE Journal of Selected Topics in Signal Processing</em> for Sep. 2024 to Sep. 2025. An invited webinar highlighting the key findings will be released early next year.</li>
 </ul>
 
 <div class="site-section-title">older news</div>
 
 <ul class="site-timeline site-timeline-muted">
+  <li><span class="site-date">Dec 12, 2025:</span> Our paper “Joint Communications and Sensing Hybrid Beamforming Design via Deep Unfolding” is listed among the <span class="hl">25 most downloaded papers</span> in <em>IEEE Journal of Selected Topics in Signal Processing</em> for Sep. 2024 to Sep. 2025. An invited webinar highlighting the key findings will be released early next year.</li>
   <li><span class="site-date">Oct 30, 2025:</span> Our paper “Hybrid RIS Aided Wireless Communications” won the <span class="hl">Best Paper Award</span> at <em>ISAP 2025</em>.</li>
   <li><span class="site-date">Sep 23, 2025:</span> Ali’s and Phuong’s papers accepted to <em>IEEE NFV-SDN 2025</em>.</li>
   <li><span class="site-date">Sep 9, 2025:</span> Paper accepted to <em>IEEE Journal on Selected Areas in Communications</em>.</li>
