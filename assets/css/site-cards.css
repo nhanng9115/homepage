@@ -733,3 +733,7 @@ h1, h2, h3, h4, .page__title, .author__name, .site-section-title, .cv-title,
   :root, html[data-theme="dark"] { --site-link: #8fb4e0; }
   :root, html[data-theme="dark"] { --global-link-color: #8fb4e0; --global-link-color-visited: #8fb4e0; }
 }
+
+/* ---- Venue names (journal / conference) share the accent colour of the paper numbers ---- */
+.cv-paper em,
+.site-card em { color: var(--site-acc); }

@@ -355,7 +355,7 @@ show_bibtex: true   # change to false to hide BibTeX buttons
 .pub-justify li a,
 .pub-justify li .pub-title { color: #000 !important; font-weight: 400; }
 .pub-justify li a:hover { color: var(--acc) !important; }
-.pub-justify li span em { color: #333333; font-weight: 400; }
+.pub-justify li span em { color: var(--acc); font-weight: 400; }
 .pub-justify li .pub-doi a { color: #828282 !important; font-weight: 400; }
 .pub-justify li .pub-doi a:hover { color: var(--acc) !important; }
 .pub-justify li [style*="#dc2626"] { color: var(--acc) !important; }
@@ -448,7 +448,7 @@ show_bibtex: true   # change to false to hide BibTeX buttons
   .pub-justify li a,
   .pub-justify li .pub-title { color: #f0f0f0 !important; }
   .pub-justify li a:hover { color: var(--acc) !important; }
-  .pub-justify li span em { color: #c9c9c9; }
+  .pub-justify li span em { color: var(--acc); }
   .pub-justify li .pub-doi a { color: #b1b1b1 !important; }
   .pub-justify li a.pub-view-btn,
   .pub-justify li summary span {
